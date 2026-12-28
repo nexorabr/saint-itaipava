@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Saint Café Itaipava</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#241611;--cho:#3a2218;--cr:#f6eee2;--cr2:#ebdcc6;--car:#c9772f;--car-d:#8a4a14;--car-l:#efb06b;--ch:#b3262e;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Albert Sans',sans-serif;background:var(--cr);color:var(--esp);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.05}
+.bt{display:inline-block;background:var(--ch);color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:4px;letter-spacing:.02em}
+.bt.alt{background:transparent;border:2px solid currentColor;color:inherit}
+.wrap{padding:72px var(--m)}
+.rot{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--car-d);margin-bottom:14px}
+.dark .rot{color:var(--car-l)}
+.dark{background:var(--esp);color:var(--cr)}
+nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);color:var(--cr)}
+nav b{font-family:'DM Serif Display',serif;font-weight:400;font-size:22px}
+nav a{color:var(--cr);font-size:14px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--car-l)}
+.top{background:var(--esp);color:var(--cr);display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.top .ph{aspect-ratio:4/5;overflow:hidden}
+.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:40px var(--m) 56px}
+.top h1{font-size:clamp(44px,13vw,84px);margin-bottom:18px}
+.top h1 em{color:var(--car-l)}
+.top p{font-size:19px;max-width:30em;margin-bottom:28px;color:var(--cr2)}
+.top .bs{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--car);color:var(--esp);display:flex;justify-content:center;gap:28px;flex-wrap:wrap;padding:26px var(--m);text-align:center}
+.faixa strong{font-family:'DM Serif Display',serif;font-size:44px;font-weight:400;line-height:1;display:block}
+.faixa span{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.vit h2,.casa h2,.gal h2,.dps h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9vw,56px);margin-bottom:14px}
+.vit .sub{margin-bottom:36px;max-width:34em}
+.vit{padding:72px 0 24px} .vit .in{padding:0 var(--m)}
+.item{margin:0 var(--m) 44px;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 2px 0 var(--cr2)}
+.item .pic{aspect-ratio:4/5;overflow:hidden}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tx{padding:24px 22px 28px}
+.item .n{font-family:'DM Serif Display',serif;color:var(--ch);font-size:20px}
+.item h3{font-size:32px;margin:4px 0 10px}
+.item p{margin-bottom:18px}
+.casa .pic{aspect-ratio:4/3;overflow:hidden;margin:0 0 28px;border-radius:4px}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{margin-bottom:14px;max-width:34em}
+.frase{background:var(--ch);color:#fff;padding:80px var(--m);text-align:center}
+.frase p{font-family:'DM Serif Display',serif;font-size:clamp(32px,8.5vw,58px);line-height:1.12;max-width:16em;margin:0 auto}
+.galg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.g{aspect-ratio:1;overflow:hidden;border-radius:3px}
+.g img{width:100%;height:100%;object-fit:cover}
+.g0,.g5{grid-column:1/-1;aspect-ratio:4/3}
+.dps .lista{display:grid;gap:20px;margin-top:28px}
+.dp{background:var(--cho);padding:28px 24px;border-radius:4px}
+.st{color:var(--car-l);letter-spacing:.2em;margin-bottom:12px}
+.dp blockquote{font-size:17px}
+.dp figcaption{margin-top:16px;font-weight:700}
+.dp figcaption span{font-weight:400;color:var(--cr2)}
+.ped form{background:#fff;padding:26px 22px;border-radius:4px;margin-top:26px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:12px}
+.ped label{display:block}
+fieldset label{border:2px solid var(--cr2);padding:14px 16px;border-radius:4px;font-weight:500;display:flex;gap:12px;align-items:center}
+fieldset label:has(input[type=checkbox]:checked){background:var(--esp);color:var(--cr);border-color:var(--esp)}
+label:has(:focus-visible){outline:3px solid var(--car)}
+.ped input[type=text]{width:100%;padding:14px;border:2px solid var(--cr2);border-radius:4px;font:inherit;margin:8px 0 18px}
+[data-msg]{background:var(--cr);padding:14px;border-radius:4px;font-size:15px;margin-bottom:18px}
+.ped form>label:not(:first-child){font-weight:700;margin-top:20px}
+.duv details{border-bottom:1px solid #5a3b2c;padding:20px 0}
+.duv summary{font-weight:700;font-size:18px;cursor:pointer}
+.duv details p{margin-top:10px;color:var(--cr2)}
+.hor ul{list-style:none;padding:0;margin:24px 0 30px;max-width:420px}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--cr2)}
+.hor address{font-style:normal;margin-bottom:26px}
+footer{background:var(--esp);color:var(--cr2);padding:36px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:900px}
+ .top .ph{order:2;aspect-ratio:auto;height:100%}
+ .top .tx{align-self:center;padding:120px 64px 80px 8vw}
+ .wrap{padding:110px 8vw}
+ .vit .in{padding:0 8vw} .vit{padding:110px 0 40px}
+ .lista0{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:0 8vw}
+ .lista0 .item{margin:0}
+ .lista0 .item:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ .lista0 .item:last-child .pic{aspect-ratio:auto}
+ .item .pic{aspect-ratio:1}
+ .casa{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center} .casa .pic{margin:0}
+ .galg{grid-template-columns:repeat(3,1fr)} .g0,.g5{grid-column:auto;aspect-ratio:1}
+ .dps .lista{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="top">
+<nav><b>Saint Café</b><a href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" data-botao-topo>Pedir</a></nav>
+<div class="ph" data-entra="foto"><div class="pic" style="height:100%"><img src="img/hero.jpg" alt="Taça de sobremesa com chantili, crocante e cereja"></div></div>
+<div class="tx"><div class="rot" data-abre="0" style="color:var(--car-l)">Itaipava, Petrópolis</div>
+<h1 data-abre="1">Sobremesa de taça, <em>café da manhã</em> e chocolate quente.</h1>
+<p data-abre="2">Para o passeio de fim de semana, o café da tarde e a mesa farta de manhã. Escolha aqui e peça no WhatsApp.</p>
+<div class="bs" data-abre="3" data-cta-topo><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt alt" href="#vitrine">Ver o que tem</a></div></div>
+</header>
+<div class="faixa"><div><strong>4,6</strong><span>nota no Google</span></div><div><strong>248</strong><span>avaliações</span></div><div><strong>7 dias</strong><span>aberto por semana</span></div></div>
+<section class="vit" id="vitrine"><div class="in"><div class="rot">A vitrine</div><h2>O que sai da cozinha</h2><p class="sub">Cinco pedidos para escolher. Toque em um e a mensagem já vai pronta para o WhatsApp da casa.</p></div><div class="lista0"><article class="item" data-entra="sobe"><div class="pic"><img src="img/cafe.jpg" alt="Café da manhã" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Café da manhã</h3><p>Para quem quer começar o dia sentado, com calma. Numa avaliação no Google, o combo de café da manhã deu para 3 adultos.</p><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20caf%C3%A9%20da%20manh%C3%A3.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/taca.jpg" alt="Taça de sobremesa" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Taça de sobremesa</h3><p>Para a pausa da tarde ou o fim do passeio por Itaipava: chantili e crocante numa taça de pé.</p><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20a%20ta%C3%A7a%20de%20sobremesa.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/choco.jpg" alt="Chocolate quente" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Chocolate quente</h3><p>Para o dia frio da serra, quando a tarde pede algo quente.</p><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20quente.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Fatia de bolo com café" loading="lazy" style="object-position:20% 50%"></div><div class="tx"><span class="n">04</span><h3>Fatia de bolo com café</h3><p>Para um café a dois no meio da tarde, depois do passeio.</p><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20uma%20fatia%20de%20bolo%20com%20caf%C3%A9.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/mesa.jpg" alt="Waffle e croissant" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Waffle e croissant</h3><p>Para a mesa de café da manhã em grupo: waffle, croissant, torradas e potinhos para dividir.</p><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20waffle%20e%20o%20croissant.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="casa wrap"><div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Entrada do Saint Café em Itaipava" loading="lazy"></div><div><div class="rot">A casa</div><h2>No caminho de quem passeia por Itaipava</h2><p>O Saint Café fica na Estrada União e Indústria, 10055, em Itaipava, Petrópolis.</p><p>Chegou? Peça a mesa, escolha entre o café da manhã, a sobremesa de taça ou o chocolate quente e fique o tempo que quiser.</p><a data-btn class="bt" href="https://maps.google.com/?cid=12823582428038413180" target="_blank" rel="noopener">Ver no mapa</a></div></section>
+<section class="frase"><p data-palavras>Um café para sentar, pedir sem pressa e ficar um tempo.</p></section>
+<section class="gal wrap"><div class="rot">Da mesa</div><h2>Direto da mesa dos clientes</h2><div class="galg"><div class="g g0"><img src="img/cereja.jpg" alt="Taça de sobremesa com cereja" loading="lazy"></div><div class="g g1"><img src="img/suco.jpg" alt="Suco de laranja e xícara Saint Café" loading="lazy"></div><div class="g g2"><img src="img/waffle.jpg" alt="Waffle e pães na mesa" loading="lazy"></div><div class="g g3"><img src="img/chantilly.jpg" alt="Chocolate quente com chantili" loading="lazy"></div><div class="g g4"><img src="img/xicara.jpg" alt="Xícara Saint Café" loading="lazy"></div><div class="g g5"><img src="img/bacon.jpg" alt="Bacon e ovos mexidos" loading="lazy"></div></div></section>
+<section class="dps dark wrap"><div class="rot">Quem foi</div><h2>Quem deu 5 estrelas</h2><div class="lista"><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fui conhecer o Saint Café em junho de 2026. Estava tudo tão gostoso que nem sei como explicar. Meus favoritos foram a torta de morango e o chocolate quente com kinder ovo!<br>Fomos bem atendidos e receberam muito bem meu cãozinho. Foi ótimo encontrar um café pet friendly em Itaipava.</blockquote><figcaption>José J. <span>no Google</span></figcaption></figure><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Café da manhã muito bom, o combo de R$95 deu tranquilamente para 3 adultos.</blockquote><figcaption>Guilherme B. <span>no Google</span></figcaption></figure><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fomos à Saint Café quando estávamos a passeio em Itaipava. Fomos em dois dias diferentes e pedimos os seguintes itens do cardápio: torrada Petrópolis de Três Queijos, torradas especiais de Gorgonzola com Nozes e Mel e Brie com Parma. Todas bem preparadas e prato bem apresentado. Para beber pedimos o Chai Latte (estava bem cremoso e equilibrado nas especiairias), Choconhaque suíço, expresso com chantily e Café da Serra. Todos muito bons. Super recomendo a loja.</blockquote><figcaption>Priscila S. <span>no Google</span></figcaption></figure><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Ambiente lindo e aconchegante, ótimo atendimento e opções maravilhosas no cardápio. Torradas Petrópolis deliciosas em especial a de omelete com peito de Peru e queijo. Fondue delicioso. Um lugar perfeito para tomar um ótimo café e bater um papo tranquilo. No coração de Itaipava em frete ao parque de exposição. Tem opções para tolerantes a glúten e lactose como pão de amêndoas e salgadinho de abóbora com frango. Amei o lugar e sem dúvidas voltarei sempre lá.</blockquote><figcaption>Talita S. <span>no Google</span></figcaption></figure></div></section>
+<section class="ped wrap"><div class="rot">Monte o seu pedido</div><h2>O que vai hoje?</h2>
+<form data-pedido="5524993115942" data-oi="Oi, Saint Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e como fazemos?"><fieldset><legend>Marque o que quer</legend><label><input type="checkbox" value="Café da manhã" checked>Café da manhã</label><label><input type="checkbox" value="Taça de sobremesa">Taça de sobremesa</label><label><input type="checkbox" value="Chocolate quente">Chocolate quente</label><label><input type="checkbox" value="Fatia de bolo">Fatia de bolo</label><label><input type="checkbox" value="Waffle e croissant">Waffle e croissant</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Saint Café! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5524993115942" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="duv dark wrap"><div class="rot">Dúvidas</div><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer em "Monte o seu pedido" e toque em enviar. A conversa abre no WhatsApp da casa com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores não estão aqui. Pergunte no WhatsApp e a casa responde.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Posso levar meu cachorro?</summary><p>Uma avaliação no Google conta que receberam bem um cãozinho. Confirme no WhatsApp antes de ir.</p></details>
+<details><summary>Tem opção sem glúten ou sem lactose?</summary><p>Uma avaliação no Google cita pão de amêndoas e um salgadinho de abóbora com frango para quem tem essa restrição. Pergunte no WhatsApp o que tem hoje.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h30 às 19h30. Sábado até 20h30 e domingo até 19h30.</p></details></section>
+<section class="hor wrap"><div class="rot">Horário e endereço</div><h2>Venha tomar um café</h2><ul><li><span>Segunda a sexta</span><b>08:30 às 19:30</b></li><li><span>Sábado</span><b>08:30 às 20:30</b></li><li><span>Domingo</span><b>08:30 às 19:30</b></li></ul><address>Estrada União e Indústria, 10055<br>Itaipava, Petrópolis - RJ, 25730-736</address><a data-btn class="bt" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer>Saint Café Itaipava · Estrada União e Indústria, 10055, Itaipava, Petrópolis</footer>
+<a data-btn class="bt fixo" id="fixo" href="https://wa.me/5524993115942?text=Oi%2C%20Saint%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
